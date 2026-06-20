@@ -1,0 +1,38 @@
+---
+description: 一键下载 YouTube Shorts 频道最新视频，自动去重处理并打包成 ZIP
+alwaysApply: false
+enabled: true
+updatedAt: 2026-06-06T15:17:06.843Z
+provider: 
+---
+
+# YouTube Shorts 视频下载+去重
+
+当用户说"下载 @xxx 频道最新 N 个视频"或类似的话时，执行以下流程：
+
+1. 运行 `python3 /Users/dawei/CodeBuddy/Claw/auto_pipeline.py --channel "@频道名" --count N`
+2. 脚本会自动：获取视频链接 → 下载（用 Chrome cookies） → 去重处理 → ZIP 打包
+3. 完成后 ZIP 文件在当前目录，通过微信文件传输助手发到手机
+
+## 常用命令
+```bash
+# 下载频道最新视频
+python3 auto_pipeline.py --channel "@DDD_Official-m8y" --count 20
+
+# 只处理已有视频
+python3 auto_pipeline.py --skip-download
+
+# 从 URL 列表下载
+python3 auto_pipeline.py --urls shorts_urls.txt
+```
+
+## 去重参数
+- 裁剪边缘 2%
+- 加速 5%
+- 随机水平翻转（不会倒立）
+- 微震动（每3秒偏移1-2像素）
+
+## 注意事项
+- 需要 Chrome 浏览器打开并登录 YouTube
+- 每个视频间隔 30-90 秒避免限速
+- 最终输出 ZIP 文件，微信发给手机解压即可

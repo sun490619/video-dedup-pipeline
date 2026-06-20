@@ -1,0 +1,8 @@
+*.zip
+*.tar.gz
+raw_*/
+processed_*/
+youtube_cookies.txt
+www.youtube.com_cookies.txt
+__pycache__/
+*.pyc

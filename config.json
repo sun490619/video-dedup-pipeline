@@ -1,0 +1,14 @@
+{
+    "channel": "@DDD_Official-m8y",
+    "count": 20,
+    "crop": 0.02,
+    "speed": 1.05,
+    "flip": true,
+    "shake": true,
+    "keep_audio": true,
+    "audio_volume": 0.3,
+    "raw_dir": "./raw_videos",
+    "processed_dir": "./processed_videos",
+    "min_delay": 30,
+    "max_delay": 90
+}
